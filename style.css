@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+/* Main Box */
+#wrapper {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  padding: 30px 35px;
+  width: 360px;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+/* Headings */
+#wrapper h1 {
+  margin-bottom: 15px;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+#wrapper p {
+  font-size: 14px;
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+
+/* Form */
+.form {
+  margin: 20px 0;
+}
+
+.form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.guessField {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.guessSubmit {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #ff9800;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.guessSubmit:hover {
+  background: #e68900;
+}
+
+/* Result Section */
+.resultParas {
+  margin-top: 15px;
+}
+
+.resultParas p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.guesses {
+  color: #ffeb3b;
+  font-weight: 600;
+}
+
+.lastResult {
+  color: #00e676;
+  font-weight: 600;
+}
+
+/* Low / High message */
+.lowOrHi h3 {
+  margin-top: 10px;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+/* New Game Button */
+.resultParas button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #00e5ff;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.resultParas button:hover {
+  background: #00bcd4;
+}
+#subt{
+    font-size: 15px;
+    padding: 7px;
+    border-radius: 20px;
+    background-color: #da3267;
+    color: #fff;
+    border: none;
+}
